@@ -1,5 +1,18 @@
-"depends": {
-  "fabricloader": ">=0.16.0",
-  "minecraft": "26.3",
-  "fabric-api": "*"
+{
+  "schemaVersion": 1,
+  "id": "donutbot",
+  "version": "1.0.0",
+  "name": "DonutBot",
+  "description": "DonutBot Fabric mod",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.donutbot.DonutBotClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=26.3",
+    "fabric-api": "*"
+  }
 }
